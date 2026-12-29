@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" role="img" aria-labelledby="title desc">
+  <title id="title">Signal Atlas section divider</title>
+  <desc id="desc">A fine cyan route line with three map stations.</desc>
+  <path d="M0 36H1200" stroke="#23445a" stroke-width="2"/>
+  <path d="M88 36H1112" stroke="#24495f" stroke-width="3"/>
+  <g fill="#0a2036" stroke="#82cee5" stroke-width="4"><circle cx="88" cy="36" r="8"/><circle cx="600" cy="36" r="8"/><circle cx="1112" cy="36" r="8"/></g>
+  <circle cx="600" cy="36" r="3" fill="#82cee5"/>
+</svg>

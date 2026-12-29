@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-labelledby="title desc">
+  <title id="title">Air Quality Index Prediction</title>
+  <desc id="desc">A particulate and contour-line illustration for an air-quality prediction project using Python and machine learning.</desc>
+  <rect x="2" y="2" width="716" height="356" rx="4" fill="#f7fafb" stroke="#dce7ec" stroke-width="3"/>
+  <path d="M30 286H690" stroke="#dce7ec" stroke-width="2"/>
+  <text x="44" y="101" fill="#102b46" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">Air Quality Prediction</text>
+  <text x="46" y="155" fill="#435f72" font-family="Arial, Helvetica, sans-serif" font-size="24">Estimates air quality from data.</text>
+  <text x="46" y="229" fill="#2879a5" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">PYTHON / MACHINE LEARNING</text>
+  <g fill="none" stroke="#b6dce7" stroke-width="3">
+    <circle cx="590" cy="156" r="83"/><circle cx="590" cy="156" r="61"/><circle cx="590" cy="156" r="39"/>
+    <path d="M501 156C523 126 547 125 569 149S616 188 642 157 669 125 684 141" stroke="#2879a5" stroke-width="4"/>
+  </g>
+  <g fill="#2879a5"><circle cx="542" cy="101" r="7"/><circle cx="649" cy="103" r="5"/><circle cx="665" cy="192" r="8"/><circle cx="520" cy="204" r="5"/><circle cx="593" cy="156" r="11"/></g>
+  <path d="M44 315H326" stroke="#2879a5" stroke-width="4"/><circle cx="326" cy="315" r="7" fill="#2879a5"/>
+</svg>

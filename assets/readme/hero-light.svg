@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">Pankaj Kamble, Signal Atlas</title>
+  <desc id="desc">A navy and cyan editorial banner with a plotted route, signal rings, and a traffic-sign diamond.</desc>
+  <style>
+    .route { stroke-dasharray: 14 18; animation: trace 30s linear infinite; }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 7s ease-in-out infinite; }
+    @keyframes trace { to { stroke-dashoffset: -320; } }
+    @keyframes pulse { 50% { opacity: .46; transform: scale(1.09); } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }
+  </style>
+  <rect width="1200" height="400" fill="#f7fafb"/>
+  <path d="M0 64H1200M0 336H1200M52 0V400M1148 0V400" fill="none" stroke="#dce7ec" stroke-width="2"/>
+  <path d="M0 122H1200M0 278H1200" fill="none" stroke="#edf2f4" stroke-width="2"/>
+  <g fill="#102b46" font-family="Arial, Helvetica, sans-serif">
+    <text x="78" y="150" font-size="80" font-weight="700">Pankaj Kamble</text>
+    <text x="82" y="220" font-size="42" font-weight="700" letter-spacing="1">Aspiring developer</text>
+    <text x="82" y="285" font-size="40" font-weight="400">Curious by nature. Building with data.</text>
+  </g>
+  <path d="M80 320H650" stroke="#2879a5" stroke-width="4"/>
+  <circle cx="80" cy="320" r="8" fill="#2879a5"/>
+  <g fill="none" stroke="#b6dce7" stroke-width="2">
+    <path d="M753 400C785 324 836 300 876 272S930 221 949 184 1013 127 1084 111 1147 79 1200 40"/>
+    <path d="M802 400C830 337 868 316 902 284S957 229 974 193 1036 146 1094 131 1152 100 1200 68"/>
+    <path d="M848 400C875 348 904 329 930 300S980 248 999 211 1053 169 1108 154 1160 127 1200 99"/>
+    <path d="M740 40H1200M740 360H1200M760 0V400M1120 0V400" stroke="#e1ebef"/>
+  </g>
+  <path class="route" d="M778 360C840 346 854 281 910 263S966 213 982 174 1042 138 1092 118 1142 86 1170 42" fill="none" stroke="#2879a5" stroke-width="5"/>
+  <g class="pulse" fill="#f7fafb" stroke="#2879a5" stroke-width="5">
+    <circle cx="910" cy="263" r="12"/>
+    <circle cx="982" cy="174" r="12"/>
+    <circle cx="1092" cy="118" r="12"/>
+  </g>
+  <g transform="translate(1051 222) rotate(45)">
+    <rect x="-38" y="-38" width="76" height="76" rx="4" fill="#f7fafb" stroke="#102b46" stroke-width="5"/>
+    <path d="M0 -20V20M-20 0H20" stroke="#2879a5" stroke-width="5"/>
+  </g>
+  <circle cx="1170" cy="42" r="26" fill="none" stroke="#bce7f3" stroke-width="5"/>
+  <circle cx="1170" cy="42" r="8" fill="#2879a5"/>
+</svg>

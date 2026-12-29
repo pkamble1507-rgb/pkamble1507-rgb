@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160" role="img" aria-labelledby="title desc">
+  <title id="title">Pankaj Kamble, closing route</title>
+  <desc id="desc">A closing Signal Atlas route ending at Pankaj Kamble's initials.</desc>
+  <rect x="2" y="2" width="1196" height="156" rx="4" fill="#0a2036" stroke="#23445a" stroke-width="3"/>
+  <path d="M48 80H1000C1054 80 1066 48 1104 48" fill="none" stroke="#24495f" stroke-width="4"/>
+  <path d="M48 80H1000C1054 80 1066 48 1104 48" fill="none" stroke="#82cee5" stroke-width="2" stroke-dasharray="3 18"/>
+  <circle cx="48" cy="80" r="10" fill="#82cee5"/><circle cx="1000" cy="80" r="8" fill="#0a2036" stroke="#82cee5" stroke-width="4"/>
+  <g transform="translate(1104 48) rotate(45)"><rect x="-28" y="-28" width="56" height="56" rx="3" fill="#0a2036" stroke="#d5e6ec" stroke-width="4"/></g>
+  <text x="1090" y="60" fill="#f7fafb" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700">P</text>
+  <text x="48" y="130" fill="#f7fafb" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" letter-spacing="2">PANKAJ KAMBLE</text>
+  <text x="1150" y="124" text-anchor="end" fill="#82cee5" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" letter-spacing="2">KEEP EXPLORING</text>
+</svg>
