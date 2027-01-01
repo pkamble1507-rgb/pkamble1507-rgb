@@ -1,3 +1,37 @@
+## Run the portfolio locally
+
+This is a static HTML, CSS, and JavaScript portfolio. It has no build step or package dependencies. Start a local web server from the repository root so the browser can load each section:
+
+1. Open PowerShell in this folder.
+2. Run `py -m http.server 8000` (or `python -m http.server 8000` if `py` is unavailable).
+3. Open [http://localhost:8000](http://localhost:8000) in your browser.
+4. Stop the server with `Ctrl+C` when you are finished.
+
+Opening `index.html` directly as a `file://` URL will not load the HTML section files; use the local server instead.
+
+## Portfolio structure
+
+```text
+index.html
+style.css
+script.js
+sections/
+  home/index.html
+  about/index.html
+  certificates/index.html
+  projects/index.html
+  contact/index.html
+assets/
+  readme/             # Project illustration SVGs
+  resume/             # Downloadable résumé
+```
+
+`index.html` provides the shared page shell and navigation. `script.js` loads each section, manages the mobile menu and reduced-motion-aware reveal animations, and prepares contact messages in the visitor’s email app. `style.css` contains the shared visual system and responsive layouts. Each section’s markup lives in its own folder under `sections/`.
+
+To personalize the portfolio, update the relevant section HTML, replace the résumé in `assets/resume/`, and use your own LinkedIn profile URL in `sections/contact/index.html`. The certificates section currently shows an honest empty state because no certificate details were provided. The contact form uses `mailto:` and requires an email app; it does not submit to a server.
+
+## Profile and featured work
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">

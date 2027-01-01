@@ -1,0 +1,24 @@
+PANKAJ KAMBLE
+Frontend Developer | Aspiring Software Developer
+
+CONTACT
+Email: pkamble1507@gmail.com
+GitHub: https://github.com/pkamble1507
+
+PROFILE
+Emerging developer interested in building useful projects with web technologies,
+programming, and data. Focused on thoughtful interfaces, continuous learning,
+and solving everyday problems.
+
+SKILLS
+HTML, CSS, JavaScript, Python, Java, SQL
+
+PROJECTS
+Personal Portfolio Website
+Responsive portfolio built with semantic HTML, custom CSS, and JavaScript.
+
+Air Quality Index Prediction
+Machine-learning exploration of environmental data and air-quality trends.
+
+Traffic Sign Recognition
+Convolutional neural network experiment classifying traffic signs from images.
