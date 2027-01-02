@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 38px 20px; background: #f2f5f6; color: #172333; font-family: Arial, sans-serif; line-height: 1.6; }
+.resume { width: min(760px, 100%); margin: 0 auto; padding: 54px 60px; background: #fff; box-shadow: 0 12px 45px rgba(16, 27, 43, .08); }
+.resume-actions { display: flex; justify-content: space-between; margin-bottom: 42px; font-size: 13px; }
+.resume-actions a { color: #2879a5; text-decoration: none; }
+.resume-actions button { padding: 9px 14px; border: 0; background: #101b2b; color: #fff; cursor: pointer; }
+.eyebrow { color: #2879a5; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; }
+h1 { margin: 6px 0; font-size: 42px; letter-spacing: -1.5px; }
+.role { margin: 0; color: #2879a5; font-size: 17px; font-weight: 700; }
+.contact-line a { color: #2879a5; }
+section { margin-top: 33px; }
+h2 { padding-bottom: 7px; border-bottom: 1px solid #dce5e8; font-size: 18px; }
+h3 { margin: 14px 0 2px; font-size: 15px; }
+section p { margin: 4px 0; color: #526170; font-size: 13px; }
+.resume-note { margin-top: 35px; padding: 12px; background: #f5f8f8; color: #657583; font-size: 11px; }
+@media (max-width: 560px) {
+  body { padding: 0; }
+  .resume { padding: 28px 22px; }
+  .resume-actions { margin-bottom: 30px; }
+  h1 { font-size: 34px; }
+}
+@media print {
+  body { padding: 0; background: #fff; }
+  .resume { width: 100%; padding: 0; box-shadow: none; }
+  .resume-actions { display: none; }
+  .resume-note { border: 1px solid #dce5e8; }
+}

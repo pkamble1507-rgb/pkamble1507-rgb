@@ -3,50 +3,161 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10110f">
-  <meta name="description" content="Pankaj Kamble's portfolio: thoughtful web projects, skills, and ways to get in touch.">
-  <title>Pankaj Kamble — Frontend Developer</title>
+  <meta name="description" content="Pankaj Kamble is a Senior Frontend Developer and UI/UX Designer building thoughtful, responsive web experiences.">
+  <meta name="theme-color" content="#101b2b">
+  <title>Pankaj Kamble — Frontend Developer & UI/UX Designer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="sections/home/home.css">
+  <link rel="stylesheet" href="sections/about/about.css">
+  <link rel="stylesheet" href="sections/certificate/certificate.css">
+  <link rel="stylesheet" href="sections/projects/projects.css">
+  <link rel="stylesheet" href="sections/contact/contact.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
-
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <nav class="nav shell" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Pankaj Kamble, home">
-        <span class="brand-mark">P</span><span>pankaj<span class="brand-accent">.</span></span>
-      </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+      <a class="brand" href="#home" aria-label="Pankaj Kamble, home"><span class="brand-mark">P</span> Pankaj<span class="brand-dot">.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
         <span></span><span></span>
       </button>
       <div class="nav-links" id="nav-links">
-        <a href="#home">Home</a>
         <a href="#about">About</a>
-        <a href="#certificates">Certificates</a>
+        <a href="#certificate">Certificate</a>
         <a href="#projects">Projects</a>
         <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
       </div>
     </nav>
   </header>
 
-  <main id="main-content">
-    <p class="section-status shell" id="section-status" role="status" aria-live="polite">Loading portfolio…</p>
-    <noscript><p class="section-status shell">This portfolio needs JavaScript enabled to load its sections.</p></noscript>
-    <div class="section-mount" data-section="home" aria-live="polite"></div>
-    <div class="section-mount" data-section="about"></div>
-    <div class="section-mount" data-section="certificates"></div>
-    <div class="section-mount" data-section="projects"></div>
-    <div class="section-mount" data-section="contact"></div>
+  <main id="main">
+    <section class="hero shell" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</p>
+        <h1 id="hero-title">Designing<br>with <span>purpose.</span></h1>
+        <p class="hero-name">Hey, I’m Pankaj Kamble.</p>
+        <p class="hero-role">Senior Frontend Developer <span>×</span> UI/UX Designer</p>
+        <p class="hero-intro">I build clear, responsive digital experiences that pair thoughtful interfaces with clean frontend code. Bringing 1+ years of hands-on experience to every detail.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">View Projects <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="resume.html">Download Resume <span aria-hidden="true">↓</span></a>
+        </div>
+        <a class="scroll-cue" href="#about"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-frame">
+          <img src="WhatsApp%20Image%202026-12-29%20at%2011.45.09%20AM.jpeg" alt="Portrait of Pankaj Kamble">
+          <div class="portrait-caption"><span>PANKAJ KAMBLE</span><span>DESIGN · DEVELOP · DELIVER</span></div>
+        </div>
+        <span class="visual-index" aria-hidden="true">01 — 05</span>
+        <span class="visual-spark" aria-hidden="true">✳</span>
+      </div>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="shell about-grid">
+        <div class="section-heading">
+          <p class="eyebrow">A LITTLE ABOUT ME <span class="heading-rule"></span></p>
+          <h2 id="about-title">Curiosity<br>meets <span>craft.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p class="lead">I’m a frontend developer and UI/UX designer who cares about making the web feel simple, useful, and human.</p>
+          <p>With 1+ years of experience building modern, responsive websites, I bring ideas to life through considered design and dependable code. I enjoy the full process: understanding a problem, shaping an interface, and polishing the small details that make it feel right.</p>
+          <p>I’m always learning, collaborating, and looking for meaningful challenges where good design and technology can make a difference.</p>
+          <div class="about-facts">
+            <div><span class="fact-number">01</span><span>People-first design</span></div>
+            <div><span class="fact-number">02</span><span>Responsive by default</span></div>
+            <div><span class="fact-number">03</span><span>Always improving</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="certificate section shell" id="certificate" aria-labelledby="certificate-title">
+      <div class="section-topline">
+        <div class="section-heading">
+          <p class="eyebrow">LEARNING & MILESTONES <span class="heading-rule"></span></p>
+          <h2 id="certificate-title">Proof of <span>progress.</span></h2>
+        </div>
+        <p class="section-note">A growing collection of credentials and learning milestones.</p>
+      </div>
+      <div class="certificate-card">
+        <span class="certificate-icon" aria-hidden="true">✳</span>
+        <div>
+          <p class="certificate-kicker">CERTIFICATE COLLECTION</p>
+          <h3>New credentials coming soon</h3>
+          <p>Completed certificates will be added here with their issuer, date, and verification link.</p>
+        </div>
+        <span class="certificate-status">IN PROGRESS</span>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects" aria-labelledby="projects-title">
+      <div class="shell">
+        <div class="section-topline">
+          <div class="section-heading">
+            <p class="eyebrow">SELECTED WORK <span class="heading-rule"></span></p>
+            <h2 id="projects-title">Ideas made <span>real.</span></h2>
+          </div>
+          <p class="section-note">A selection of projects across frontend development and applied technology.</p>
+        </div>
+        <div class="project-list">
+          <article class="project-row">
+            <span class="project-number">01</span>
+            <div class="project-main"><h3>Personal Portfolio Website</h3><p>A responsive portfolio for showcasing work, skills, and personal story, built with semantic HTML, CSS, and JavaScript.</p></div>
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span></div>
+            <a class="project-link" href="https://github.com/pkamble1507" target="_blank" rel="noreferrer" aria-label="Visit Pankaj Kamble's GitHub for portfolio project">↗</a>
+          </article>
+          <article class="project-row">
+            <span class="project-number">02</span>
+            <div class="project-main"><h3>Air Quality Index Prediction</h3><p>A machine-learning project exploring environmental data to estimate air quality and make trends easier to understand.</p></div>
+            <div class="project-tags"><span>PYTHON</span><span>MACHINE LEARNING</span></div>
+            <a class="project-link" href="https://github.com/pkamble1507" target="_blank" rel="noreferrer" aria-label="Visit Pankaj Kamble's GitHub for air quality project">↗</a>
+          </article>
+          <article class="project-row">
+            <span class="project-number">03</span>
+            <div class="project-main"><h3>Traffic Sign Recognition</h3><p>A computer-vision experiment using image data to classify traffic signs and explore practical machine learning.</p></div>
+            <div class="project-tags"><span>PYTHON</span><span>COMPUTER VISION</span></div>
+            <a class="project-link" href="https://github.com/pkamble1507" target="_blank" rel="noreferrer" aria-label="Visit Pankaj Kamble's GitHub for traffic sign project">↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="shell contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">HAVE A PROJECT IN MIND? <span class="heading-rule"></span></p>
+          <h2 id="contact-title">Let’s make<br>something <span>matter.</span></h2>
+          <p class="contact-intro">Have a question, an opportunity, or an interesting idea? I’d love to hear from you.</p>
+          <a class="email-link" href="mailto:pkamble1507@gmail.com">pkamble1507@gmail.com <span aria-hidden="true">↗</span></a>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/pkamble1507" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" placeholder="Name" autocomplete="name" required>
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell me a little about it..." required></textarea>
+          <button class="button button-primary submit-button" type="submit">Send a message <span aria-hidden="true">↗</span></button>
+          <p class="form-note">Your email app will open with your message ready to send.</p>
+        </form>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="shell footer-inner">
-      <a class="brand footer-brand" href="#home"><span class="brand-mark">P</span><span>pankaj<span class="brand-accent">.</span></span></a>
-      <p>Designed with curiosity. Built with care.</p>
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">P</span> Pankaj<span class="brand-dot">.</span></a>
+      <p>Designed with care. Built to keep learning.</p>
       <a class="back-top" href="#home">BACK TO TOP ↑</a>
     </div>
   </footer>
